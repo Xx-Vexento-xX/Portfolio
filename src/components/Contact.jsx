@@ -16,8 +16,8 @@ const items = [
   {
     icon: "fa-brands fa-github",
     label: "GitHub",
-    value: "DaEpickid540",
-    href: "https://github.com/DaEpickid540",
+    value: "Xx-Vexento-xX",
+    href: "https://github.com/Xx-Vexento-xX",
   },
   {
     icon: "fa-solid fa-robot",

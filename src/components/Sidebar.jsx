@@ -77,7 +77,7 @@ export default function Sidebar({ open, onNavigate }) {
         </button>
         <a
           className="nav-item"
-          href="https://github.com/DaEpickid540"
+          href="https://github.com/Xx-Vexento-xX"
           target="_blank"
           rel="noreferrer"
         >

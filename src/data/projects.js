@@ -16,7 +16,7 @@ export const projects = [
       "A personal AI operating system: an Express backend routes chat and voice through an agentic tool pipeline (calculator, weather, notes, todos, search, calendar), streams responses token-by-token over SSE, and keeps two layers of memory (regex-based fact extraction and behavioral feedback) persisted to disk. A Claw Relay module drives remote keyboard/mouse control on Windows, macOS, and Linux, plus an ESP32 BLE relay for controlling Chromebooks and sandboxed devices.",
     categories: ["ai", "esp32"],
     tech: ["JavaScript", "Express", "SSE", "ESP32", "BLE", "LoRA / Qwen"],
-    github: "https://github.com/DaEpickid540/ARIA",
+    github: "https://github.com/Xx-Vexento-xX/ARIA",
     featured: true,
   },
   {
@@ -27,7 +27,7 @@ export const projects = [
       "ESP32 sensor and actuator nodes (door, motion, flood, smoke/CO, panic button, doorbell cam, smart plugs, RGB lights, RFID locks, garage door) talk to a Raspberry Pi hub running NOVA, a LoRA-adapted Qwen model, entirely offline via Ollama. Sensors authenticate with API keys plus HMAC-SHA256 signed payloads, and a schema-validation layer blocks impossible actions like unlocking a door remotely. Trained on 1,718 examples; optional voice control via local Whisper + Piper TTS.",
     categories: ["ai", "esp32"],
     tech: ["ESP32", "Raspberry Pi", "Python", "Ollama", "LoRA / Qwen2.5", "HMAC-SHA256"],
-    github: "https://github.com/DaEpickid540/OpenHome",
+    github: "https://github.com/Xx-Vexento-xX/OpenHome",
   },
   {
     id: "grind",
@@ -37,7 +37,7 @@ export const projects = [
       "A full-stack self-improvement app: habit tracking with XP and streaks, AI-generated weekly schedules, skill leveling, gym logs with auto-calculated 1RM, AI meal photo scanning for calories/macros, a teacher/coach class system, and real-time friend leaderboards. Supports Groq, Gemini, OpenRouter, Anthropic, DeepSeek, and OpenAI as pluggable AI providers.",
     categories: ["ai", "webapps"],
     tech: ["React", "Vite", "Firebase"],
-    github: "https://github.com/DaEpickid540/GRIND",
+    github: "https://github.com/Xx-Vexento-xX/GRIND",
   },
   {
     id: "hf-models",
@@ -65,7 +65,7 @@ export const projects = [
       "An ESP32 dev board with a reed switch detects when a door opens and pings a Flask server over WiFi to launch a random educational site (Khan Academy, Coursera, Brilliant). Deep sleep keeps standby current near 10µA for 6-12 months of battery life on two AA packs, and WiFi credentials live outside version control.",
     categories: ["esp32"],
     tech: ["ESP32", "Arduino", "Python", "Flask", "Deep Sleep"],
-    github: "https://github.com/DaEpickid540/mom-detector",
+    github: "https://github.com/Xx-Vexento-xX/mom-detector",
   },
   {
     id: "tokenmaxer",
@@ -75,7 +75,7 @@ export const projects = [
       "An idle/incremental clicker game where you burn tokens instead of baking cookies. Buy real-world AI \"burners\" across 8 unlockable categories, mock-call bigger models for temporary multipliers, survive disasters and sabotage events, rebirth for permanent buffs, and climb a Firebase-backed cloud leaderboard. Includes a pop-out mini player via Document Picture-in-Picture for burning tokens while you work.",
     categories: ["games"],
     tech: ["JavaScript", "HTML", "CSS", "Firebase"],
-    github: "https://github.com/DaEpickid540/tokenmaxer",
+    github: "https://github.com/Xx-Vexento-xX/tokenmaxer",
     live: "https://tokenmaxer.web.app/",
     featured: true,
   },
@@ -86,7 +86,7 @@ export const projects = [
     description: "A Godot 4 game built with GDScript, currently in active development.",
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
-    github: "https://github.com/DaEpickid540/panic",
+    github: "https://github.com/Xx-Vexento-xX/panic",
     featured: true,
   },
   {
@@ -97,7 +97,7 @@ export const projects = [
       "A first-person rage room built in Godot 4: smash everything with a sledgehammer, flamethrower, or katana, including custom-loaded photos.",
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
-    github: "https://github.com/DaEpickid540/rage-room",
+    github: "https://github.com/Xx-Vexento-xX/rage-room",
   },
   {
     id: "imposter",
@@ -106,7 +106,7 @@ export const projects = [
     description: "A browser-based social deduction game in the spirit of Among Us / Mafia.",
     categories: ["games"],
     tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/imposter",
+    github: "https://github.com/Xx-Vexento-xX/imposter",
     live: "https://theimposter-game.web.app/",
   },
   {
@@ -117,7 +117,7 @@ export const projects = [
       "A Firebase-hosted library platform with three portals. Students check out and return books, build wishlists via Google Books search, and track reading history. Teachers manage inventory by title/author/ISBN, run bi-weekly check-in reports, and issue class invite codes. Admins get live Firestore stats, user management, and a maintenance mode. Includes optional AI integration via the Groq API and six themed color presets.",
     categories: ["webapps"],
     tech: ["JavaScript", "Firebase", "Firestore", "Google Sign-In", "Google Books API"],
-    github: "https://github.com/DaEpickid540/BookWare",
+    github: "https://github.com/Xx-Vexento-xX/BookWare",
     featured: true,
   },
   {
@@ -127,7 +127,7 @@ export const projects = [
     description: "A secure Firebase-backed app built for a swim team to manage rosters and team operations.",
     categories: ["webapps"],
     tech: ["TypeScript", "Firebase"],
-    github: "https://github.com/DaEpickid540/swimware",
+    github: "https://github.com/Xx-Vexento-xX/swimware",
     featured: true,
   },
   {
@@ -137,7 +137,7 @@ export const projects = [
     description: "A self-hosted, open-source scheduling platform built as a free alternative to FlexiSched.",
     categories: ["webapps"],
     tech: ["TypeScript", "Firebase"],
-    github: "https://github.com/DaEpickid540/opensched",
+    github: "https://github.com/Xx-Vexento-xX/opensched",
     live: "https://opensched-app.web.app/",
     featured: true,
   },
@@ -148,8 +148,8 @@ export const projects = [
     description: "A mapping system built to help navigate a school campus.",
     categories: ["basic-js"],
     tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/School-Map",
-    live: "https://daepickid540.github.io/School-Map/",
+    github: "https://github.com/Xx-Vexento-xX/School-Map",
+    live: "https://xx-vexento-xx.github.io/School-Map/",
   },
   {
     id: "masonnavconsole",
@@ -158,8 +158,8 @@ export const projects = [
     description: "A JavaScript-based navigation console project.",
     categories: ["basic-js"],
     tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/MasonNavConsole",
-    live: "https://daepickid540.github.io/MasonNavConsole/",
+    github: "https://github.com/Xx-Vexento-xX/MasonNavConsole",
+    live: "https://xx-vexento-xx.github.io/MasonNavConsole/",
   },
   {
     id: "morse",
@@ -169,8 +169,8 @@ export const projects = [
       "A simple converter that turns English into Morse code or vice versa, built for the Signs, Signals, and Codes Scouting merit badge.",
     categories: ["basic-js"],
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/DaEpickid540/Morse2.0",
-    live: "https://daepickid540.github.io/Morse2.0/",
+    github: "https://github.com/Xx-Vexento-xX/Morse2.0",
+    live: "https://xx-vexento-xx.github.io/Morse2.0/",
     featured: true,
   },
   {
@@ -180,8 +180,8 @@ export const projects = [
     description: "Takes in a diameter and generates a pixel-accurate circle.",
     categories: ["basic-js"],
     tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/Circle-Generator",
-    live: "https://daepickid540.github.io/Circle-Generator/",
+    github: "https://github.com/Xx-Vexento-xX/Circle-Generator",
+    live: "https://xx-vexento-xx.github.io/Circle-Generator/",
   },
   {
     id: "number-guessing-game",
@@ -190,8 +190,8 @@ export const projects = [
     description: "A number guessing game built from a coding course that taught the basics of DOM manipulation.",
     categories: ["basic-js"],
     tech: ["JavaScript", "DOM"],
-    github: "https://github.com/DaEpickid540/Number-Guessing-game",
-    live: "https://daepickid540.github.io/Number-Guessing-game/",
+    github: "https://github.com/Xx-Vexento-xX/Number-Guessing-game",
+    live: "https://xx-vexento-xx.github.io/Number-Guessing-game/",
   },
 ];
 
