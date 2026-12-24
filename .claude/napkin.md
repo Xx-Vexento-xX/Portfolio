@@ -16,7 +16,7 @@
 
 ## Domain Behavior Guardrails
 1. **[2026-12-13] Only public repos get cards**
-   Do instead: run `gh repo view DaEpickid540/<repo> --json visibility` before adding a card; private repos 404 for visitors.
+   Do instead: run `gh repo view Xx-Vexento-xX/<repo> --json visibility` before adding a card; private repos 404 for visitors.
 2. **[2026-12-13] Project copy must come from the repo, not guesses**
    Do instead: pull descriptions from the project's README and code, and ask the user about personal facts (age, roles, hobbies).
 3. **[2026-12-13] `ProjectCard` always renders `project.github`**

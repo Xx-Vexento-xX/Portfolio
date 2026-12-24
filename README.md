@@ -35,7 +35,7 @@ npm run preview # preview the production build locally
 ```
 
 `vite.config.js` sets `base: "/Portfolio/"` to match this repo's GitHub
-Pages URL (`daepickid540.github.io/Portfolio/`).
+Pages URL (`xx-vexento-xx.github.io/Portfolio/`).
 
 ## Deploy
 
@@ -46,4 +46,4 @@ the repo's **Settings → Pages**, set the source to **GitHub Actions** once.
 ## Contact
 
 - Email: sarvin.sukhe@gmail.com
-- GitHub: [github.com/DaEpickid540](https://github.com/DaEpickid540)
+- GitHub: [github.com/Xx-Vexento-xX](https://github.com/Xx-Vexento-xX)
