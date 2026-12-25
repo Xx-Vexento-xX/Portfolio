@@ -250,17 +250,6 @@ export const projects = [
     featured: true,
   },
   {
-    id: "school-map",
-    title: "School Map",
-    subtitle: "Room finder for a school campus",
-    description:
-      "Pick a building and room across five buildings and three floors, and the floor map shows where it is. Share a route as a short link stored in Firestore, or ask for a room in plain English through an optional Groq-powered AI mode. It still works as a static site with no Firebase config.",
-    categories: ["basic-js"],
-    tech: ["JavaScript", "Firebase", "Groq API"],
-    github: "https://github.com/Xx-Vexento-xX/School-Map",
-    live: "https://mason-navigator-app.web.app/",
-  },
-  {
     id: "dream-center",
     title: "Dream Center",
     subtitle: "Static site for Mason High School's Dream Center",
